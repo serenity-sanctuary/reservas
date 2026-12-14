@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serenity Sanctuary | Spa Vivo & Guardería Infantil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- BARRA SUPERIOR DE UTILIDAD -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-group">
+        <span>AMBIENTE: <strong>BOTÁNICO &amp; FAMILIAR</strong></span>
+        <span class="sep">|</span>
+        <span>GUARDERÍA ACTIVA CON CADA TURNO DE SPA</span>
+      </div>
+      <div class="utility-links">
+        <a href="#servicios-spa">TRATAMIENTOS</a>
+        <span class="sep">|</span>
+        <a href="#guia-guarderia">GUARDERÍA</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ENCABEZADO PRINCIPAL -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <a href="#" class="logo-block">
+        <span class="logo-script">Serenity Sanctuary</span>
+        <span class="logo-sub">SPA &amp; GUARDERÍA INFANTIL</span>
+      </a>
+      <nav class="main-nav">
+        <nav class="main-nav">
+     <a href="#inicio">INICIO</a>
+     <a href="#servicios-spa">TIPOS DE SPA</a>
+     <a href="#beneficios">CUIDADOS</a>
+     <a href="#guia-guarderia">GUÍA NIÑOS</a>
+     <a href="#reserva-combinada" class="nav-cta">RESERVAR</a>
+   </nav>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO BANNER CON IMAGEN DEMOSTRATIVA Y CONTROLES LATERALES -->
+  <section id="inicio" class="hero-banner">
+    <img
+      id="hero-img"
+      src="img/hero-spa.jpg"
+      alt="Ambiente relajante de spa y bienestar en Serenity Sanctuary"
+      class="hero-photo"
+      onerror="this.style.display='none'"
+    />
+    <div class="hero-overlay"></div>
+    <button type="button" id="prev-slide" class="hero-arrow prev" aria-label="Imagen anterior">&lsaquo;</button>
+    <button type="button" id="next-slide" class="hero-arrow next" aria-label="Siguiente imagen">&rsaquo;</button>
+
+    <div class="hero-content">
+      <span id="hero-kicker" class="hero-kicker">BIENESTAR REAL Y CUIDADO INFANTIL</span>
+      <h1 id="hero-title">Serenity Spa &amp; Guardería</h1>
+      <p id="hero-desc">Disfrutá de tratamientos revitalizantes mientras los más chicos juegan y descansan en un espacio verde y seguro.</p>
+      <a href="#servicios-spa" class="hero-btn">EXPLORAR EXPERIENCIAS</a>
+    </div>
+  </section>
+
+  <!-- FRANJA DE TIPOS DE SPA SELECCIONABLES CON IMÁGENES -->
+  <section id="servicios-spa" class="showcase-strip container">
+    <div class="section-heading">
+      <span class="section-tag">EXPERIENCIAS SELECCIONABLES</span>
+      <h2>Tipos de Spa Disponibles</h2>
+      <p>Hacé clic en cualquier experiencia para seleccionarla, ver su foto demostrativa y sincronizarla con la guardería.</p>
+    </div>
+    <div id="grid-spa" class="spa-strip-grid"></div>
+  </section>
+
+  <!-- FRANJA DE PILARES / DESTACADOS DEL ECOSISTEMA -->
+  <section id="beneficios" class="pillars-section">
+    <div class="container">
+      <div class="section-heading centered">
+        <span class="section-tag">SERVICIOS</span>
+        <h2>Lo Mejor Para Vos y Tu Familia</h2>
+      </div>
+      <div class="pillars-grid">
+        <div class="pillar-item">
+          <div class="pillar-circle">01</div>
+          <h4>HIDROTERAPIA VIVA</h4>
+          <p>Aguas templadas, sales herbales y circuito revitalizante.</p>
+        </div>
+        <div class="pillar-item">
+          <div class="pillar-circle">02</div>
+          <h4>MASAJES BOTÁNICOS</h4>
+          <p>Técnicas suaves y profundas con aceites naturales.</p>
+        </div>
+        <div class="pillar-item">
+          <div class="pillar-circle">03</div>
+          <h4>SALAS VERDES</h4>
+          <p>Espacios luminosos, ventilados y sin pantallas para niños.</p>
+        </div>
+        <div class="pillar-item">
+          <div class="pillar-circle">04</div>
+          <h4>ATENCIÓN DIRECTA</h4>
+          <p>Educadoras dedicadas y aviso inmediato si se necesita.</p>
+        </div>
+        <div class="pillar-item">
+          <div class="pillar-circle">05</div>
+          <h4>MERIENDA SANA</h4>
+          <p>Frutas frescas, agua segura y control de alergias.</p>
+        </div>
+        <div class="pillar-item">
+          <div class="pillar-circle">06</div>
+          <h4>REPORTE AL RETIRO</h4>
+          <p>Detalle claro de cómo estuvo el niño durante tu sesión.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUÍA DEMOSTRATIVA DE CUIDADOS INFANTILES CON IMÁGENES -->
+  <section id="guia-guarderia" class="container care-section">
+    <div class="section-heading">
+      <span class="section-tag">GUÍA DEMOSTRATIVA</span>
+      <h2>Cuidados Que Reciben los Niños en la Guardería</h2>
+      <p>Explorá cada etapa del acompañamiento infantil mientras realizás tu tratamiento en el spa.</p>
+    </div>
+
+    <div id="tabs-cuidados" class="care-tabs"></div>
+    <div id="detalle-cuidado" class="care-card-panel"></div>
+  </section>
+
+  <!-- BLOQUE INFERIOR: HORARIOS + FOTO + RESERVA SINCRONIZADA -->
+  <section id="reserva-combinada" class="booking-section">
+    <div class="container booking-layout">
+      <div class="hours-box">
+        <span class="section-tag">HORARIOS</span>
+        <h3>Días de Atención</h3>
+        <p class="hours-intro">Coordinamos el ingreso a la guardería 15 minutos antes de tu turno de spa para una transición tranquila.</p>
+        <div class="hours-row">
+          <span>LUN - SÁB:</span>
+          <strong>08:30 - 20:00</strong>
+        </div>
+        <div class="hours-row">
+          <span>DOMINGOS:</span>
+          <strong>10:00 - 18:00</strong>
+        </div>
+      </div>
+
+      <div class="booking-visual-card">
+        <div class="booking-photo-wrap">
+          <img
+            src="img/MC_MDEMC_Marriott_Medellin_Spa_1920x1080.jpg"
+            alt="Preparación de aceites naturales y descanso en Serenity Sanctuary"
+            class="booking-photo"
+            onerror="this.style.display='none'"
+          />
+          <div class="booking-photo-fallback">
+            <span>FOTO DEMOSTRATIVA DEL SPA</span>
+            <small>Colocá tu imagen en <code>img/spa-reserva.jpg</code></small>
+          </div>
+        </div>
+
+        <form id="form-reserva-spa" class="emerald-form">
+          <h4>Reserva Sincronizada</h4>
+          <input type="text" id="adulto-nombre" placeholder="Nombre del adulto" required />
+          <input type="text" id="nino-nombre" placeholder="Nombre y edad del niño/a" required />
+          <input type="text" id="spa-elegido" readonly required />
+          <button type="submit" class="btn-submit">CONFIRMAR TURNO</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container">
+      <div id="confirmacion-box" class="confirm-toast hidden"></div>
+    </div>
+  </section>
+
+  <footer class="main-footer">
+    <div class="container footer-inner">
+      <span>Serenity Sanctuary &mdash; Ecosistema Spa &amp; Guardería Infantil</span>
+    
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
